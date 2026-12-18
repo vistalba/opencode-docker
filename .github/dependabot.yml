@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # GitHub Actions used in the build workflow
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # Base image in the Dockerfile (node:*-slim)
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
