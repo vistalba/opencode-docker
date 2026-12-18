@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM node:24-trixie-slim
+FROM node:25-trixie-slim
 
 ARG OPENCODE_VERSION
 ARG KUBECTL_MINOR=v1.34
